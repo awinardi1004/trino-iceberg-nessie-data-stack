@@ -27,7 +27,7 @@ conn = trino.dbapi.connect(
 )
 cur = conn.cursor()
 
-# fungsi bantu untuk escape value (simple)
+# fungsi bantu untuk escape value
 def format_value(v):
     if pd.isna(v):
         return "NULL"
