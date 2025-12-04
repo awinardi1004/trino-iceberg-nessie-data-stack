@@ -1,0 +1,4 @@
+data_quality/.ipynb_checkpoints/
+lakehouse/warehouse/
+lakehouse/minio-data/
+lakehouse/metabase-data/

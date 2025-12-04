@@ -1,0 +1,9 @@
+Column,Dtype,Non-null Count,Null Count,Null %,Unique Values,Sample Values,Invalid Count,Invalid %
+transaction_id,object,10000,0,0.0,10000,"['TXN_1961373', 'TXN_4977031', 'TXN_4271903', 'TXN_7034554', 'TXN_3160411']",0,0.0
+item,object,9667,333,3.33,10,"['Coffee', 'Cake', 'Cookie', 'Salad', 'Smoothie']",636,6.36
+quantity,object,9862,138,1.38,7,"['2', '4', '5', '3', '1']",341,3.41
+price_per_unit,object,9821,179,1.79,8,"['2.0', '3.0', '1.0', '5.0', '4.0']",354,3.54
+total_spent,object,9827,173,1.73,19,"['4.0', '12.0', 'ERROR', '10.0', '20.0']",329,3.29
+payment_method,object,7421,2579,25.79,5,"['Credit Card', 'Cash', 'UNKNOWN', 'Digital Wallet', 'ERROR']",599,5.99
+location,object,6735,3265,32.65,4,"['Takeaway', 'In-store', 'UNKNOWN', 'ERROR']",696,6.96
+transaction_date,object,9841,159,1.59,367,"['2023-09-08', '2023-05-16', '2023-07-19', '2023-04-27', '2023-06-11']",301,3.01
